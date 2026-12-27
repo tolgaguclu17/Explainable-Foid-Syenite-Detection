@@ -1,0 +1,9 @@
+data/*
+!data/.gitkeep
+runs/
+*.pt
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
